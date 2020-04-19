@@ -8,8 +8,7 @@ You can disable certain features or change values by doing the following:
  
 Let's take a look in the **config.yml**   
 This is the default config. During updates, when values change, you will most likely lose the notes for the config. You can get these back by deleting your config, or checking back here.
-```
-#!yaml
+```yaml
 # Settings
 
 # Notes in this config are lost on updates if the config file changes
@@ -182,8 +181,7 @@ Mechanics:
 ```
 ### **Thirst**
 For a more detailed description of the thirst system, check out the [**Hydration Wiki**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)
-```
-#!yaml
+```yaml
   # When enabled, players will need to drink water to replenish their thirst levels
   Thirst:
     Enabled: true
@@ -221,8 +219,7 @@ For a more detailed description of the thirst system, check out the [**Hydration
 ```
 ### **Energy System**
 For a more detailed explanation of the energy system, check out the [**Energy Wiki**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Energy) 
-```
-#!yaml
+```yaml
   # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects
   Energy:
     # With this enabled, players will need to sleep often or risk losing energy
