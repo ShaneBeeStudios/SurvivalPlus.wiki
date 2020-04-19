@@ -7,8 +7,8 @@
 ## __More Info__
 - [**Mechanics**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Mechanics)
 - [**Tools**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools)
-    - [**Hatchet**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#hatchet)
-    - [**Mattock**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#mattock)
+    - [**Hatchet**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#hatchet-)
+    - [**Mattock**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#mattock-)
     - [**Shiv**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#shiv)
     - [**Hammer**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#hammer)
     - [**Sickle**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Tools#sickle)
