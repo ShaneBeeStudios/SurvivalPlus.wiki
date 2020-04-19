@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # **PlaceholderAPI Placeholders**
 
 ### * Requires [**PlaceholderAPI**](https://www.spigotmc.org/resources/placeholderapi.6245/)

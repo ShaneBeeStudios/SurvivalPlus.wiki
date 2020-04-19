@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 ## __Default Config__
 
 You can disable certain features or change values by doing the following:   
@@ -181,7 +181,7 @@ Mechanics:
             duration: 20
 ```
 ### **Thirst**
-For a more detailed description of the thirst system, check out the [**Hydration Wiki**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)
+For a more detailed description of the thirst system, check out the [**Hydration Wiki**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)
 ```
 #!yaml
   # When enabled, players will need to drink water to replenish their thirst levels
@@ -220,7 +220,7 @@ For a more detailed description of the thirst system, check out the [**Hydration
       water: 18
 ```
 ### **Energy System**
-For a more detailed explanation of the energy system, check out the [**Energy Wiki**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Energy) 
+For a more detailed explanation of the energy system, check out the [**Energy Wiki**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Energy) 
 ```
 #!yaml
   # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects

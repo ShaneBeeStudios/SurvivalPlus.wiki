@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # **Mechanics**
 **SurvivalPlus** changes a whole bunch of standard **Minecraft** mechanics, to make the game a little more interesting.
 
@@ -9,7 +9,7 @@ We removed some of **Minecraft**'s boring tools, and replaced them with ones tha
 We decided to change up some of the vanilla recipes so the player is required to gather more resources to craft some basic things. You will see in your recipe book some of the changes.
 
 ## **Thrist, Nutrients & Fatigue** ![](https://i.imgur.com/zQh7FLD.png)
-It always seems too easy to stay alive in **Minecraft** right? You just have to eat and blamo, you are healed. We added [**thirst**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Hydration), [**nutrients**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Food-&-Farming#markdown-header-food-diversity) and [**fatigue**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Fatigue). You will need to drink water, eat a variety of foods and sleep enough to stay healthy.
+It always seems too easy to stay alive in **Minecraft** right? You just have to eat and blamo, you are healed. We added [**thirst**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration), [**nutrients**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Food-&-Farming#markdown-header-food-diversity) and [**fatigue**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Fatigue). You will need to drink water, eat a variety of foods and sleep enough to stay healthy.
 
 ## **Shared Workbench** ![](https://i.imgur.com/sE6R7FW.png)
 #### **NOTE:** 

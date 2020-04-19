@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # **Energy** ![](https://i.imgur.com/ayEA0iB.png)
 A player's energy is a double value maxed at 20.0.   
 Their energy will rise and drop based on different conditions  
@@ -12,7 +12,7 @@ When it's at lower levels, the player will suffer some not-so-nice effects.
 ## Energy Increase:
 - When a player sleeps thru the night (ex: all players sleep at the same time and night is skipped) the player's energy will be increased to the maximum value
 - If night can't be skipped a player can lay in their bed and their energy will slowly climb
-- Drinking [**coffee**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Hydration#markdown-header-coffee) will increase a player's energy (handy if a player is mining, busy doing a task or not close to a bed)
+- Drinking [**coffee**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration#markdown-header-coffee) will increase a player's energy (handy if a player is mining, busy doing a task or not close to a bed)
 
 ## Energy Effects:
 - When a player's energy is moderately low they will have a harder time mining.
@@ -39,4 +39,4 @@ Many values for the energy system can be modified in the config:
     coffee: true
 ```
 
-Check out [**Status**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Status) for info on how to check your energy level.
+Check out [**Status**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Status) for info on how to check your energy level.

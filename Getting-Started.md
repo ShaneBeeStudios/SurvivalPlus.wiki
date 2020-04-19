@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # __Welcome to SurvivalPlus__
 SurvivalPlus is a Minecraft plugin that adds new contents and experience to Minecraft Survival gameplay
 
@@ -77,7 +77,7 @@ If you are thirsty, craft a **Bowl** to obtain water.
 Simply throw **1 Bowl** into a water source, it will become a **Water Bowl**.
 ![https://drive.google.com/uc?id=1qP_RLIYx_kAHQphgijBpM7dXHrHpPhnM](https://drive.google.com/uc?id=1qP_RLIYx_kAHQphgijBpM7dXHrHpPhnM)
 
-Drinking it will quench the thirst, but **purified water** is recommended when cauldrons are affordable. (See section [**Hydration**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)).
+Drinking it will quench the thirst, but **purified water** is recommended when cauldrons are affordable. (See section [**Hydration**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)).
 
 ## __Plan and craft__
 Then, you craft a **Workbench** like so:

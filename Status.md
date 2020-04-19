@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # Status
 You can check your hunger or thirst by typing **/status **  
 **3 bars** representing **Hunger**, **Thirst** and **Energy** will be shown to the player in their HealthBoard.    
@@ -7,9 +7,9 @@ The bars are also presented when consuming items. (If ScoreboardStatus is not en
 ### /status can have one argument to show specific details
 - all - show all status
 - hunger - toggle/show hunger value
-- thirst - toggle/show [**thirst**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Hydration) value
-- energy - toggle/show [**energy**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Energy) level
-- nutrients - toggle/show [**nutrient**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Food-&-Farming#food-diversity) values  
+- thirst - toggle/show [**thirst**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration) value
+- energy - toggle/show [**energy**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Energy) level
+- nutrients - toggle/show [**nutrient**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Food-&-Farming#food-diversity) values  
 - none - toggle all status messages off
 
 **Alerts** will be displayed when either one drops down to a dangerous value. (Scoreboard Mode is off)

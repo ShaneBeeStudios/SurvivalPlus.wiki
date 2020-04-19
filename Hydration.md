@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # **Thirst**
 Thirst caps at 40 points, reduced when exhaustion point reaches the maximum. If Thirst drops to 0, the player will suffer from dehydration and loses health. See [**Status**](https://github.com/ShaneBeeTK/SurvivalPlus/wiki/Status) for info on how to check your thirst status.    
 ### Thirst points:

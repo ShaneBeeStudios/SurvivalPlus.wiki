@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # Sleepy Time ![](https://i.imgur.com/ayEA0iB.png)
 If a player is not sleeping for an entire night, fatigue level will increase.
 ## For each level of Fatigue:
@@ -12,6 +12,6 @@ If a player is not sleeping for an entire night, fatigue level will increase.
 Sleeping through the night resets Fatigue Level to 0.  
 If a player is not able to fully sleep through the night, due to many people on the server, a player can lay in bed and their energy level will increase (1 level for every 30 seconds in bed - configurable)
 
-Players can also drink [**coffee**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Hydration#markdown-header-coffee) to energize themselves, in the event they are not near a bed.
+Players can also drink [**coffee**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration#markdown-header-coffee) to energize themselves, in the event they are not near a bed.
   
-Check out [**Status**](https://bitbucket.org/ShaneBeeStudios/SurvivalPlus/wiki/Status) for info on how to check your fatigue level.
+Check out [**Status**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Status) for info on how to check your fatigue level.
