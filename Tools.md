@@ -1,4 +1,4 @@
-[**Home**](https://bitbucket.org/ShaneBeeStudios/survivalplus/wiki/Home)
+[**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
 # __Custom Tools__
 **SurvivalPlus** comes with a bunch of new custom tools, that are all designed to add to the mechanics of the game.
 
