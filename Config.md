@@ -182,7 +182,6 @@ Mechanics:
 ### **Thirst**
 For a more detailed description of the thirst system, check out the [**Hydration Wiki**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)
 ```yaml
-  # When enabled, players will need to drink water to replenish their thirst levels
   Thirst:
     Enabled: true
     # The level of thirst a player starts out with (max = 40)
@@ -194,6 +193,16 @@ For a more detailed description of the thirst system, check out the [**Hydration
     MeltSnow: true
     # The rate at which a player's thirst level will drop (value from 0.01 -> 1.0)
     DrainRate: 1.0
+    # If player is in a HOT biome, drain 1 extra thirst point every X seconds
+    # This helps speed up thirst draining when a player is in a hot biome like the desert or savannah
+    # (ex: at a rate of 30, thirst drops 2 points a minute, which means the player would lose all thirst in 20 minutes)
+    # If set to 0, this will be disabled
+    HeatDrain: 30
+    # If player is in the nether, drain 1 extra thirst point every X seconds
+    # This helps speed up thirst draining when a player is in the nether
+    # (ex: at a rate of 30, thirst drops 2 points a minute, which means the player would lose all thirst in 20 minutes)
+    # If set to 0, this will be disabled
+    NetherDrain: 30
     # The amount of damage a player takes when their thirst level is empty
     DamageRate: 1.0
     # The level of thirst that will be replenished when a player consumes this item
@@ -220,14 +229,19 @@ For a more detailed description of the thirst system, check out the [**Hydration
 ### **Energy System**
 For a more detailed explanation of the energy system, check out the [**Energy Wiki**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Energy) 
 ```yaml
-  # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects
+    # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects
   Energy:
     # With this enabled, players will need to sleep often or risk losing energy
     enabled: true
     # Warn the player via message when energy starts dropping below 10
     warning: true
     # The amount of energy a player loses every 5 seconds of gameplay
-    drain-rate: 0.015 # Default (0.015) equivalent to 3.6 levels in 1 MC day (20 minutes)
+    # Default (0.015) equivalent to 3.6 levels in 1 MC day (20 minutes)
+    drain-rate: 0.015
+    # If the player is in a cold biome, exposed to the sky, drain energy quicker
+    # Default (0.015) equivalent to 3.6 levels in 1 MC day (20 minutes)
+    # Setting to 0 will disable this
+    cold-drain-rate: 0.015
     # Every 5 seconds a player spends in bed, the level of energy to increase
     sleeping-refresh-rate: 0.83 # Default (0.83) equivalent to 10 levels in 1 minute
     # Every 5 seconds a player spends sitting in a chair, the level of energy to increase
@@ -238,6 +252,10 @@ For a more detailed explanation of the energy system, check out the [**Energy Wi
     exhaustion: 0.15
     # Enables coffee recipes and effects (Drink coffee to regain energy)
     coffee: true
+    # Player will get a few minutes of absorption when their energy is high
+    absorption: true
+    # Player will get a few minutes of haste when their energy is high
+    haste: true
 
   Hunger:
     # The level of hunger a player starts out with (max = 40)(this is a mixture of hunger and saturation)
@@ -262,6 +280,7 @@ For a more detailed explanation of the energy system, check out the [**Energy Wi
 
   # When a player throws a snowball it will place a snow layer on the ground
   SnowballRevamp: true
+
   # Currently disabled, do not use!!!
   SnowGenerationRevamp: false
   
@@ -307,6 +326,23 @@ For a more detailed explanation of the energy system, check out the [**Energy Wi
     # If persistent torches are enabled
     PersistentTorches: true
 
+  # WEATHER MECHANICS
+  # These mechanics change how weather affects the player
+  Weather:
+    Enabled: false
+    # Speed modifiers adjust player's speed based on weather
+    speed:
+      # This is the base speed (vanilla speed = 0.10) when a player is in normal conditions
+      base: 0.10
+      # The speed when the player is in the rain
+      rain: 0.085
+      # The speed when the player is in the rain and its thundering
+      storm: 0.075
+      # The speed when the player is walking on snow
+      snow: 0.065
+      # The speed when the player is walking in a snow storm
+      snowstorm: 0.05
+
 # Mechanics that flow around entities
 Entity-Mechanics:
   # When a player opens a chest in the nether, and it contains gold items, zombie pigmen will attack the player
@@ -325,8 +361,22 @@ Entity-Mechanics:
     enabled: true
     # Chance of drops (out of 100)
     chance: 15
+  # When enabled, breeding chickens will not spawn baby chickens, but rather drop eggs
+  # The eggs that drop during breeding will always spawn a chicken
+  # The eggs that drop naturally by chickens are not affected by this
+  chicken-breeding:
+    enabled: true
+    # The maximum amount of eggs that will drop when breeding (random between 1 and this number)
+    max-eggs: 4
+    # Chickens spawned from eggs will always be a baby
+    always-baby: true
+    # The amount of ticks this chicken will be a baby for
+    # If 'always-baby = false' this time will only be applied to baby chickens
+    # Vanilla default = 24,000 ticks = 20 minutes
+    baby-ticks: 48000
 
 # Enables custom recipes (Overrides vanilla recipes)
+# Disable these if you prefer to just use the vanilla recipes
 Recipes:
   Saddle: true
   Nametag: true
