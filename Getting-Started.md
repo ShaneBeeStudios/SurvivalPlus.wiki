@@ -6,7 +6,7 @@ SurvivalPlus is a Minecraft plugin that adds new contents and experience to Mine
 ## __Getting started__
 First of all, wooden tools and golden tools are removed.
 
-![](https://docs.google.com/uc?id=0B8D0KMKK7musay1aNFQ3NnBLVkU)
+![](https://i.imgur.com/XC3viy4.pnghttps://i.imgur.com/XC3viy4.png)
 
 So how can you survive without wooden tools?
 
@@ -31,7 +31,7 @@ First, find some trees. Gather some **sticks** by breaking the **leaves**.
 
 Sticks are also obtainable from **Saplings**.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musZWRIV3BPOUVUdnM](https://docs.google.com/uc?id=0B8D0KMKK7musZWRIV3BPOUVUdnM)
+![](https://i.imgur.com/0ozS4dK.jpg)
 
 Next, find some **gravels**. Gather some **flints** by breaking them.
 
@@ -41,7 +41,7 @@ Gravel is usually found near **lakes, rivers, extreme hills, caves, and cliffs**
 
 Hmm, if you can't find any gravel in your area, try the following method if it's available:
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musaEZMckVoX2xleDQ](https://docs.google.com/uc?id=0B8D0KMKK7musaEZMckVoX2xleDQ)
+![](https://i.imgur.com/CVczm83.jpg)
 
 Now you can make a **Hatchet** with these two items.
 
@@ -51,7 +51,7 @@ Break down some logs with your Hatchet, convert some logs into planks and sticks
 
 Now you can make a **Mattock**.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musYzVUYjVZdEU0Ylk](https://docs.google.com/uc?id=0B8D0KMKK7musYzVUYjVZdEU0Ylk)
+![](https://i.imgur.com/A3EAaKi.jpg)
 
 Next, find some **stones**. No, you can't break dirt straight down to find stones yet, you will need a **shovel**.
 
@@ -59,7 +59,7 @@ Hence, find a cave, or a mountain. Gather stones, and if you're lucky, get some 
 
 To make a workbench, you need the last tool, **Hammer**.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musWnlUcmhGZnd6VjA](https://docs.google.com/uc?id=0B8D0KMKK7musWnlUcmhGZnd6VjA)
+![](https://i.imgur.com/jsaE07K.jpg)
 
 It is used to make **workbenches** and **build artificial blocks**.(See below)
 
@@ -75,29 +75,29 @@ Harvest **cows** and **sheep** to obtain **Leather** and **String**(from Wool)
 ## __Hydration__
 If you are thirsty, craft a **Bowl** to obtain water.   
 Simply throw **1 Bowl** into a water source, it will become a **Water Bowl**.
-![https://drive.google.com/uc?id=1qP_RLIYx_kAHQphgijBpM7dXHrHpPhnM](https://drive.google.com/uc?id=1qP_RLIYx_kAHQphgijBpM7dXHrHpPhnM)
+![](https://i.imgur.com/XD1bKd3.png)
 
 Drinking it will quench the thirst, but **purified water** is recommended when cauldrons are affordable. (See section [**Hydration**](https://github.com/ShaneBeeStudios/SurvivalPlus/wiki/Hydration)).
 
 ## __Plan and craft__
 Then, you craft a **Workbench** like so:
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musdkJOOEhpQ2lGR0k](https://docs.google.com/uc?id=0B8D0KMKK7musdkJOOEhpQ2lGR0k)
+![](https://i.imgur.com/rRYoPou.jpg)
 
 With your workbench, you can upgrade your tools to stone tools.
 
 With a shovel, digging Gravel is less risky to get a flint.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musSjE0cVQ3Z25uYXc](https://docs.google.com/uc?id=0B8D0KMKK7musSjE0cVQ3Z25uYXc)
+![](https://i.imgur.com/kdOyWNv.jpg)
 
 ## __We need to go deeper__
 Need to discover the underground? You'll need **Torches**.
 
 But you need to make a **Firestriker** for igniting.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musd2labkZOZEJPZWs](https://docs.google.com/uc?id=0B8D0KMKK7musd2labkZOZEJPZWs)
+![](https://i.imgur.com/IiaiqQ8.jpg)
 
-![https://docs.google.com/uc?id=1xwc4U78qX-qz_eZ-TkUyDTAaJjmswxpQ](https://docs.google.com/uc?id=1xwc4U78qX-qz_eZ-TkUyDTAaJjmswxpQ)
+![](https://i.imgur.com/kUMOKEl.jpg)
 
 Firestriker can also be used like **flint and steel**, **cook** some meat, **smelt** some simple items.
 
@@ -105,7 +105,7 @@ It has a **durability of 8**. Right-click on the ground to set it on fire.
 
 To use the **smelting option** of a firestriker, right click while sneaking.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musZlFnMDB3eFg0Sk0](https://docs.google.com/uc?id=0B8D0KMKK7musZlFnMDB3eFg0Sk0)
+![](https://i.imgur.com/morJ41K.jpg)
 
 **Controls:**
 
@@ -117,33 +117,33 @@ To use the **smelting option** of a firestriker, right click while sneaking.
 
 Any cookable **Food**
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musaDZMNjJJLWdrYkU](https://docs.google.com/uc?id=0B8D0KMKK7musaDZMNjJJLWdrYkU)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musaDZMNjJJLWdrYkU)
 
 **Charcoal**
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musWFBwLW1iaC1HMWM](https://docs.google.com/uc?id=0B8D0KMKK7musWFBwLW1iaC1HMWM)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musWFBwLW1iaC1HMWM)
 
 **Glass**
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musMmczNU1Ybk5MYnM](https://docs.google.com/uc?id=0B8D0KMKK7musMmczNU1Ybk5MYnM)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musMmczNU1Ybk5MYnM)
 
 **Brick**
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musNTR1ZmNiX0lQb2s](https://docs.google.com/uc?id=0B8D0KMKK7musNTR1ZmNiX0lQb2s)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musNTR1ZmNiX0lQb2s)
 
 To make a **Furnace**, further works are required.
 
 Start gathering some **Clay** by breaking clay blocks, or you can craft clay using SAND, DIRT and a WATER BOWL:
 
-![https://docs.google.com/uc?id=16dGGRI7DI3SuUHD3VvxWsd_KWXafzyIf](https://i.imgur.com/ANowDyK.png)
+![](https://i.imgur.com/ANowDyK.png)
 
 Turn clay balls into **Brick** with Firestriker, it's an essential material for making furnaces.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musNTR1ZmNiX0lQb2s](https://docs.google.com/uc?id=0B8D0KMKK7musNTR1ZmNiX0lQb2s)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musNTR1ZmNiX0lQb2s)
 
 Make your own **Furnace** in the workbench.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musVkdXMHZkLWRTTTQ](https://docs.google.com/uc?id=0B8D0KMKK7musVkdXMHZkLWRTTTQ)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musVkdXMHZkLWRTTTQ)
 
 Now you can smelt ores with Furnace.
 
@@ -152,13 +152,13 @@ Time to settle, make sure you bring the workbench with you, it's important.
 
 Make some **Chests** to store your items.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musMmNxNlQ3ZkY2ZHM](https://docs.google.com/uc?id=0B8D0KMKK7musMmNxNlQ3ZkY2ZHM)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musMmNxNlQ3ZkY2ZHM)
 
 **Build your house**
 This is where hammer comes in handy.
 All **artificially crafted blocks** (eg. planks) can only be **placed** when with the use of a **hammer**.
 
-![https://docs.google.com/uc?id=0B8D0KMKK7musc05ReDBGZnZlNUk](https://docs.google.com/uc?id=0B8D0KMKK7musc05ReDBGZnZlNUk)
+![](https://docs.google.com/uc?id=0B8D0KMKK7musc05ReDBGZnZlNUk)
 
 Put a **hammer** on the **off hand**, your **blocks** on the **main hand**, start building your house!
 
