@@ -24,7 +24,7 @@ To use the smelting option of a firestriker, right click while sneaking.
 ![](https://docs.google.com/uc?id=0B8D0KMKK7musZlFnMDB3eFg0Sk0)
 #### Controls:
 - Put unsmelted/uncooked items in the smelting slot.
-- Click on the result slot to smelt/cook one item.
+- Wait for things to cook/smelt.
 - To exit, either click on the Firestriker or press Escape.
 #### Smeltables:
 - Any cookable food item
