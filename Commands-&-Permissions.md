@@ -28,4 +28,4 @@
 - **survivalplus.nutrition.gui** - Permission to use **/nutrition** command
 - **survivalplus.heal** - Permission to use **/heal** command
 - **survivalplus.heal.others** - Permission to use **/heal <player>** command
-- **survivalplus.playerdata** - Permission to use the **/playerdata** command
+- **survivalplus.playerdata** - Permission to use **/playerdata** command
