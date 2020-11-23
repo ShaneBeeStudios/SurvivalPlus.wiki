@@ -19,7 +19,7 @@
 - **/playerdata** : Set the stats of a player
     - Usage: /playerdata (player) (add/remove/set) (stat) (amount)
     - Stats: thirst, energy, proteins, salts, carbs
-    
+
 
 # Permissions
 - **survivalplus.reload** - Permission to use **/reload-survival** command
