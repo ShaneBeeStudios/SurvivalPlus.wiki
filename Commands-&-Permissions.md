@@ -16,6 +16,9 @@
     - Usuage: /nutrition   
 - **/heal [player]** : Heal yourself or a player
     - Usage: /heal or /heal player
+- **/playerdata** : Set the stats of a player
+    - Usage: /playerdata (player) (add/remove/set) (stat) (amount)
+    - Stats: thirst, energy, proteins, salts, carbs
     
 
 # Permissions
@@ -25,3 +28,4 @@
 - **survivalplus.nutrition.gui** - Permission to use **/nutrition** command
 - **survivalplus.heal** - Permission to use **/heal** command
 - **survivalplus.heal.others** - Permission to use **/heal <player>** command
+- **survivalplus.playerdata** - Permission to use the **/playerdata** command
