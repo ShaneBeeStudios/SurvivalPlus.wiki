@@ -36,10 +36,11 @@ To use the smelting option of a firestriker, right click while sneaking.
 A workbench is just a crafting table, with a nicer name.
 
 ## **Compass** ![](https://i.imgur.com/NC3IUEi.png)
-**Compass** can be used to **locate** a place, useful, never getting lost.
+**Compass** can be used to set a waypoint.  
+You can set waypoints for each world.  
 #### Controls:
-- **RIGHT BUTTON**: Set a waypoint on player's location, the compass will always point to the waypoint.
-- **LEFT BUTTON**: Tell the player's coordinates.
+- **SHIFT-RIGHT-CLICK**: Set a waypoint to the location of the click block.
+- **LEFT-CLICK**: Tells you the current waypoint set for a world.
 
 Want to go back home fast? Eat the magical **Tropical Fish** ![](https://i.imgur.com/HDkA9Qd.png)   
 You will be teleported to where the compass points at.
