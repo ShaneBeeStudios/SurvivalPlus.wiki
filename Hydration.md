@@ -65,9 +65,13 @@ Clean water will have a medium risk of getting poisoned. Theres a couple of ways
 ![](https://i.imgur.com/T6Fbio0.png)
 
 To clean water this way will take longer than most cooking recipes.
-### **Purified Water:**
-**Purified water** is the cleanest water you can get. It will have no negative side effects and it will replenish your thirst meter a lot quicker.
 
+### **Purified Water:**
+**Purified water** is the cleanest water you can get.  
+It will have no negative side effects and it will replenish your thirst meter a lot quicker.  
+We have 2 methods, the cauldron method and the brewing stand method.
+
+#### Cauldron Method:
 1) Make a **Cauldron** and prepare a **fuel block**.   
 2) Light the Cauldron with **fire**.   
 3) Fill the Cauldron with **water**.   
@@ -75,6 +79,10 @@ To clean water this way will take longer than most cooking recipes.
 4) Fill the glass bottles with this **purified water**.     
 <img width="250" alt="Screenshot 2025-02-20 at 6 47 28 PM" src="https://github.com/user-attachments/assets/3d8dbe04-373c-483c-8a08-c8029a06df22" />
 
+#### Brewing Stand Method:
+Throw some water (dirty, murky, salty or clean) into a brewing stand along with some charcoal to filter the water.   
+Mmmm, yummy purified water!   
+<img width="355" alt="Screenshot 2025-02-20 at 9 30 58 PM" src="https://github.com/user-attachments/assets/bdbb0a44-bcb4-45f6-a6bb-05b01ba96738" />
 
 ## **Coffee:**
 You can craft coffee in your crafting table.   
