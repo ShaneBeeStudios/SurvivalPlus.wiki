@@ -6,7 +6,7 @@
 
 # **Hydration**
 What's Minecraft without a little bit of thirst, right?!?!?  
-Just like eating in the game, you're going to need to also drink to keep yourself hydrated.
+Just like eating in the game, you're going to need to also drink to keep yourself hydrated.   
 This page will go over the ins and outs of hydration.
 
 # **Draining**:
