@@ -1,24 +1,50 @@
 [**Home**](https://github.com/ShaneBeeStudios/survivalplus/wiki/Home)
-# **Thirst**
-Thirst caps at 40 points, reduced when exhaustion point reaches the maximum. If Thirst drops to 0, the player will suffer from dehydration and loses health. See [**Status**](https://github.com/ShaneBeeTK/SurvivalPlus/wiki/Status) for info on how to check your thirst status.    
-### Thirst points:
-- Melon Slices restore **6 points**
-- Water Bowls restore **10 points**   
-- Hot milk restores **10 points** (Be careful, it'll burn ya)  
-- Dirty water bottles restore **13 points** 
-- Cold milk restores **15 points**
-- Clean water bottles restore **18 points**
-- Purified water bottles restore **23 points**  
-- Coffee restores **23 points**
-- Mushroom Soup restore **12 points** (Hunger is restored too, hybrid)      
-- Milk restores **30 points **
+> [!IMPORTANT]
+> All the values here are the default values of the plugin.   
+> Server owners may change these values,   
+> and this wiki may not be indicative of their changes.
 
-## **Water bowls** ![](https://i.imgur.com/rGEue00.png)
+# **Hydration**
+What's Minecraft without a little bit of thirst, right?!?!?  
+Just like eating in the game, you're going to need to also drink to keep yourself hydrated.
+This page will go over the ins and outs of hydration.
+
+# **Draining**:
+- Doing exhaustive tasks (such as running, jumping, mining) will drop your thirst level
+- Hanging out in direct sunlight in a hot biome (such as deserts, savanna and badlands) during the day will drop your thirst level    
+- Hanging out in the Nether will also drain your thirst level
+
+# **Increasing**:
+
+## Levels:
+#### Vanilla Items:
+- Apples restore **1 point**
+- Melon Slices restore **6 points**
+- Beetroot Soup restores **6 points**
+- Mushroom Stew restores **12 points**
+- Milk Buckets restore **30 points**
+- Honey Bottles restore **16 points**
+#### Custom Items:
+- Water Bowls restore **10 points**    
+- Dirty water bottles restore **7 points** 
+- Salty water bottles restore **3 points** 
+- Murky water bottles restore **3 points** 
+- Clean water bottles restore **14 points**
+- Purified water bottles restore **24 points**  
+- Cold milk restores **15 points**
+- Hot milk restores **10 points** (Be careful, it'll burn ya) 
+- Coffee restores **23 points**      
+
+## **Water bowls** 
+<img width="290" alt="Screenshot 2025-02-20 at 6 39 14 PM" src="https://github.com/user-attachments/assets/24c91378-e1a3-45ba-bdf0-27c0f25291a8" />
+
 If you are thirsty, craft a Bowl to obtain water.   
 Simply throw 1 Bowl into a water source, it will become a Water Bowl.   
 Drinking it will quench the thirst. Drinking impure water runs a 60% risk of getting poisoned for 4 seconds. Purified water is recommended when cauldrons are affordable.
 
-## **Water Bottles** ![](https://i.imgur.com/FqCDWQV.png)
+## **Water Bottles**:
+<img width="775" alt="Screenshot 2025-02-20 at 6 42 53 PM" src="https://github.com/user-attachments/assets/e4eea556-f683-4eb3-a001-e21b72322d46" />
+
 Water Bottles can be obtained by right-clicking a glass bottle into a water source, but it's not purified and not safe to drink.  
 
 Drinking impure water has high chance to get Poison for 4 seconds.
@@ -42,12 +68,15 @@ To clean water this way will take longer than most cooking recipes.
 2) Light the Cauldron with **fire**.   
 3) Fill the Cauldron with **water**.   
 ![](https://i.imgur.com/57DHtdx.png)   
-4) Fill the glass bottles with this **purified water**.       
-![](https://i.imgur.com/7TaLMJt.png)
+4) Fill the glass bottles with this **purified water**.     
+<img width="250" alt="Screenshot 2025-02-20 at 6 47 28 PM" src="https://github.com/user-attachments/assets/3d8dbe04-373c-483c-8a08-c8029a06df22" />
 
-## **Coffee:** ![](https://i.imgur.com/4Xfg3z5.png)
-Players can craft coffee in their crafting table.   
-When drank, it will increase their thirst level by 23 points, and will also refresh their energy level.
+
+## **Coffee:**
+You can craft coffee in your crafting table.   
+When drank, it will increase your thirst level by 23 points, and will also refresh your energy level.  
+<img width="250" alt="Screenshot 2025-02-20 at 6 50 02 PM" src="https://github.com/user-attachments/assets/f623f231-a34f-48da-aa35-f02f4026b71f" />
+
 
 ## **Emptying Containers**
 Simply throw a water bottle, water bowl or potion in your workbench, and you will get back an empty bottle/bowl.
