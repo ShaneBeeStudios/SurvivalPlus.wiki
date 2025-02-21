@@ -36,18 +36,22 @@ This page will go over the ins and outs of hydration.
 - Coffee restores **23 points**      
 
 ## **Water bowls** 
-<img width="290" alt="Screenshot 2025-02-20 at 6 39 14 PM" src="https://github.com/user-attachments/assets/24c91378-e1a3-45ba-bdf0-27c0f25291a8" />
+<img width="358" alt="Screenshot 2025-02-20 at 7 01 55 PM" src="https://github.com/user-attachments/assets/0160dd74-1891-4133-be8b-2b940b1be960" />
 
-If you are thirsty, craft a Bowl to obtain water.   
-Simply throw 1 Bowl into a water source, it will become a Water Bowl.   
-Drinking it will quench the thirst. Drinking impure water runs a 60% risk of getting poisoned for 4 seconds. Purified water is recommended when cauldrons are affordable.
+If you are thirsty, craft a bowl to obtain water, throw it into a water source and it'll fill up. 
+Drinking it will quench your thirst, but be warned it may cause some unwelcome side effects.   
+This is the first step in your water journey.    
+As you progress thru the game you'll be able to move up to water bottles and some delicious purified water.
 
 ## **Water Bottles**:
 <img width="775" alt="Screenshot 2025-02-20 at 6 42 53 PM" src="https://github.com/user-attachments/assets/e4eea556-f683-4eb3-a001-e21b72322d46" />
 
-Water Bottles can be obtained by right-clicking a glass bottle into a water source, but it's not purified and not safe to drink.  
+Water Bottles can be obtained by right-clicking a glass bottle into a water source.   
+Be warned, water from water sources is not purified and not safe to drink.  
+You're going to get salty water from the oceans, murky water from swamps, and dirty water from other water sources.   
+A lil secret, you can get purified water in lush cave biomes.  
 
-Drinking impure water has high chance to get Poison for 4 seconds.
+Drinking impure water has high chance of some unsavoury side effects.  
 
 To get rid of that risk, you can either clean your water or purify it:
 ### **Clean Water:**
