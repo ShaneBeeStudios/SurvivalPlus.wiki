@@ -82,7 +82,9 @@ We have 2 methods, the cauldron method and the brewing stand method.
 #### Brewing Stand Method:
 Throw some water (dirty, murky, salty or clean) into a brewing stand along with some charcoal to filter the water.   
 Mmmm, yummy purified water!   
-<img width="355" alt="Screenshot 2025-02-20 at 9 30 58 PM" src="https://github.com/user-attachments/assets/bdbb0a44-bcb4-45f6-a6bb-05b01ba96738" />
+<img width="355" alt="Screenshot 2025-02-20 at 9 39 52 PM" src="https://github.com/user-attachments/assets/1b1b5378-aebd-41c8-97f7-1f4fd747f64f" />
+<img width="355" alt="Screenshot 2025-02-20 at 9 40 08 PM" src="https://github.com/user-attachments/assets/0a5f6d27-14d1-44d5-b6d0-4618eaf35495" />
+
 
 ## **Coffee:**
 You can craft coffee in your crafting table.   
